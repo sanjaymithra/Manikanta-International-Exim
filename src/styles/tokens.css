@@ -1,0 +1,53 @@
+:root {
+  color-scheme: light;
+
+  /* Core approved light botanical palette */
+  --color-oat: #eae4d7;
+  --color-sand: #efeae0;
+  --color-ivory: #faf8f3;
+  --color-ink: #1b1e1d;
+  --color-ink-muted: #565a57;
+  --color-placeholder: #595d5a;
+  --color-line: rgb(27 30 29 / 11%);
+  --color-line-strong: rgb(27 30 29 / 20%);
+
+  /* Forest & Botanical Sage surfaces (WCAG AA compliant >= 4.5:1) */
+  --color-forest: #2e4437;
+  --color-forest-hover: #213228;
+  --color-forest-slate: #26382e;
+  --color-forest-card: #24342b;
+  --color-forest-deep: #1b2720;
+  --color-forest-accent: #385341;
+  --color-brand-accent: #4b6a55;
+  --color-sage-card: #516c5b;
+  --color-sage-why: #4e6858;
+  --color-sage-process: #4d6756;
+  --color-sage-mist: #d6e1d9;
+
+  /* Lavender accents */
+  --color-lavender: #655ca3;
+  --color-lavender-card: #c9c3e8;
+  --color-lavender-band: #cfc9ea;
+  --color-lavender-mist: #dbd6ec;
+
+  --shadow-card: 0 10px 30px rgb(27 30 29 / 6%), 0 1px 2px rgb(27 30 29 / 4%);
+
+  --font-display: 'Bricolage Grotesque Variable', 'DM Sans Variable', 'Avenir Next', sans-serif;
+  --font-sans: 'DM Sans Variable', 'DM Sans', 'Avenir Next', Avenir, sans-serif;
+
+  --type-body: 1rem;
+  --type-lede: clamp(1.0625rem, 1.45vw, 1.22rem);
+  --type-h2: clamp(2.3rem, 4vw, 3.85rem);
+
+  --ease-reveal: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-settle: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 180ms;
+  --duration-base: 320ms;
+  --duration-marquee: 36s;
+  --motion-scrub-start-opacity: 0.58;
+
+  --page-gutter: clamp(1.125rem, 5vw, 5rem);
+  --content-width: 88rem;
+  --announcement-height: 2.5rem;
+  --nav-height: 5.5rem;
+}
