@@ -1,0 +1,47 @@
+export const motion = {
+  ease: {
+    reveal: 'power3.out',
+    settle: 'power2.out',
+    count: 'power3.out',
+  },
+  duration: {
+    reveal: 0.72,
+    heroWipe: 0.85,
+    heroUnderline: 0.95,
+    parallax: 0.65,
+    counter: 0.6,
+    accordion: 0.36,
+    smoothScroll: 1.0,
+    anchorScroll: 0.95,
+    refreshDelayMs: 220,
+    marquee: 36,
+    magnetic: 0.34,
+    routeFlash: 0.45,
+    routeFlashOut: 0.38,
+  },
+  easeSettings: {
+    intro: 'power4.inOut',
+    scrub: 'none',
+  },
+  stagger: {
+    line: 0.14,
+    word: 0.065,
+    character: 0.016,
+    scrubWord: 0.04,
+  },
+  scrub: { startOpacity: 0.58 },
+  viewport: {
+    revealStart: 'top 88%',
+  },
+  scroll: {
+    counterStart: 'top 90%',
+    scrubStart: 'top 84%',
+    scrubEnd: 'bottom 50%',
+    catalogScrub: 0.9,
+    processScrub: 0.85,
+  },
+  magnetic: { strength: 0.11 },
+  reveal: { y: 18, scale: 0.99 },
+  hero: { pinEnd: '+=72%', sceneScale: 1.12, sceneYPercent: -6, mouseX: 130, mouseY: 90 },
+  canvas: { maxDpr: 1.5, maxParticles: 64, minParticles: 28, particlesPerTenPixels: 22, repulsionRadius: 110 },
+} as const;
